@@ -70,6 +70,13 @@ web_modules/
 .env.*
 !.env.example
 
+# Bot runtime risk state
+.niyam-bot-state.json
+.niyam-bot-state.json.tmp
+
+# OS metadata
+.DS_Store
+
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache

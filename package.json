@@ -1,0 +1,27 @@
+{
+  "name": "niyam-algo-trading-bot",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js algorithmic futures trading bot for Niyam Exchange",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "niyam-bot": "./src/main.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node ./src/main.js",
+    "once": "node ./src/main.js --once",
+    "mock-server": "node ./src/mockServer.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "niyam",
+    "trading-bot",
+    "algorithmic-trading",
+    "futures",
+    "nodejs"
+  ],
+  "dependencies": {}
+}
